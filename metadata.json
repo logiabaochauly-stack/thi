@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Thi Tiếng Anh 11",
+  "description": "Trang web luyện làm đề cương ôn tập cuối kỳ I môn Tiếng Anh lớp 11 (2026-2027) với giải thích chi tiết bằng tiếng Việt ngay khi chọn sai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
